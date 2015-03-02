@@ -14,13 +14,13 @@ The search page now accepts more robust search terms in the form of **search**,*
 ## Examples
 These are examples of desired searches and their accompanying GET parameters.
 * To find all Organizations which have 'foobar' in their name
-** **search** - foobar
-** **search_model** - organization
-** **search_by** - name
+  * **search** - foobar
+  * **search_model** - organization
+  * **search_by** - name
 * To list all Organizations in a particular Category 'foobar'
-** **search** - foobar
-** **search_model** - organization
-** **search_by** - category
+  * **search** - foobar
+  * **search_model** - organization
+  * **search_by** - category
 
 Only a minimal set of search parameters are supported right now. Check the *search* view in views.py to see what is supported.
 
