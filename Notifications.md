@@ -1,4 +1,4 @@
-![Database Mapping]https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xfp1/t31.0-8/10828162_910549102310097_1086319366762914319_o.jpg
+![Database Mapping](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xfp1/t31.0-8/10828162_910549102310097_1086319366762914319_o.jpg)
 
 The image above is the relational diagram of the Notification system we are implementing this semester.  Notifications are system messages sent to users alerting them about events, like a new user joining an organization or a new job request waiting for acceptance.  The purpose of this system is to make it easier for the end user to see updates to the system.  The system consists of two main components: the notification template and the notification
 
