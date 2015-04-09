@@ -19,9 +19,12 @@ Get the organization from a group
 Example Usages - ![See documentation](http://django-guardian.readthedocs.org/en/v1.2/userguide/index.html)
 --------------
 Check permissions
+
     from guardian.shortcuts import *
     from dbtest.models import * 
     some_user.has_perm('view_organization',some_organization)
     False
+
 Assign permissions to group of users
+
     assign('view_organization',some_group,some_organization)
