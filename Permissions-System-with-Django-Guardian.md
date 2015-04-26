@@ -30,7 +30,7 @@ Assign permissions to group of users
 
     assign('view_category',some_group,some_category)
 
-For more permissions examples, ![see documentation](http://django-guardian.readthedocs.org/en/v1.2/userguide/index.html)
+For more permissions examples, [see documentation](http://django-guardian.readthedocs.org/en/v1.2/userguide/index.html)
 
 Available Permissions
 ---------------------
