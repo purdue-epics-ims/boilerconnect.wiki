@@ -33,9 +33,10 @@ Assign permissions to group of users
 Available Permissions
 ---------------------
 ##Built In
-- 'edit_**model*'
-- 'add_**model**'
-- 'delete_**model**'
+- 'edit_*model_instance*'
+- 'add_*model_instance*'
+- 'delete_*model_instance*'
 
 ##Custom
-- 'view_**model**'
+- 'view_*model_instance*'
+- 'is_admin' (for Users)
