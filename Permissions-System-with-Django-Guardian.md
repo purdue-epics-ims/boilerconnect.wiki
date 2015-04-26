@@ -17,7 +17,7 @@ Access a user's list of groups
 Get the organization from a group
     some_group.organization_set
 
-Example Usages - ![See documentation](http://django-guardian.readthedocs.org/en/v1.2/userguide/index.html)
+Example Usages
 --------------
 Check permissions
 
@@ -29,6 +29,8 @@ Check permissions
 Assign permissions to group of users
 
     assign('view_category',some_group,some_category)
+
+For more permissions examples, ![see documentation](http://django-guardian.readthedocs.org/en/v1.2/userguide/index.html)
 
 Available Permissions
 ---------------------
