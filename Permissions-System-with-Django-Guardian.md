@@ -27,4 +27,4 @@ Check permissions
 
 Assign permissions to group of users
 
-    assign('view_organization',some_group,some_organization)
+    assign('view_category',some_group,some_category)
