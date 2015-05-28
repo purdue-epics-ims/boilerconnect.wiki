@@ -24,3 +24,5 @@ These are examples of desired searches and their accompanying GET parameters.
 
 Only a minimal set of search parameters are supported right now. Check the *search* view in views.py to see what is supported.
 
+`WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW`
+
