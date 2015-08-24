@@ -1,11 +1,11 @@
-# Setting up venv
+## Setting up venv
     pip install virtualenv
     virtualenv venv
-# Enter the virtual env
+## Enter the virtual env
     source venv/bin/activate
-# Install packages
+## Install packages
     pip install django==1.8.4 easy-thumbnails django-guardian django-notifications-hq pillow
-# Populate the database
+## Populate the database
     python populate.py
-# Run the server
+## Run the server
     python manage.py runserver
