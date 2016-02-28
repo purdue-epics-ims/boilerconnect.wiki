@@ -1,5 +1,5 @@
 ## Setting up venv
-    pip install virtualenv
+    sudo apt-get virtualenv
     virtualenv venv
 ## Enter the virtual env
     source venv/bin/activate
