@@ -10,6 +10,7 @@
     > if above command fails with the following message
     > django.core.management.base.CommandError: App 'dbtest' does not have migrations.
     > then run
-    > python manage.py makemigrations --empty dbtest
+    > python manage.py makemigrations --empty detest
+    > run python populate.py again
 ## Run the server
     python manage.py runserver
