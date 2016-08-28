@@ -7,5 +7,9 @@
     pip install -r requirement.txt
 ## Populate the database
     python populate.py
+    > if above command fails with the following message
+    > django.core.management.base.CommandError: App 'dbtest' does not have migrations.
+    > then run
+    > python manage.py makemigrations --empty dbtest
 ## Run the server
     python manage.py runserver
