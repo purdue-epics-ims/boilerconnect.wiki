@@ -4,7 +4,7 @@
     python manage.py test
 
 ## Coverage test
-    coverage run --source='.' manage.py test detest
+    coverage run --source='.' manage.py test dbtest
 
 ## To view the coverage test report
     coverage report
