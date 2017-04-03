@@ -4,13 +4,17 @@
 ## Enter the virtual env
     source venv/bin/activate
 ## Install packages
-    pip install -r requirement.txt
+    pip install -r requirements.txt
 ## Populate the database
     python populate.py
-    > if above command fails with the following message
-    > django.core.management.base.CommandError: App 'dbtest' does not have migrations.
-    > then run
-    > python manage.py makemigrations --empty dbtest
-    > run python populate.py again
+if above command fails with the following message
+
+    django.core.management.base.CommandError: App 'dbtest' does not have migrations.
+then run
+
+    python manage.py makemigrations --empty dbtest
+    python populate.py
+## Set up secret settings
+Copy `johnslist/secret_settings.py.template` to `johnslist/secret_settings.py` and set the variables inside.
 ## Run the server
     python manage.py runserver
