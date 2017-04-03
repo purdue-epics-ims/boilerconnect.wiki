@@ -15,6 +15,6 @@ then run
     python manage.py makemigrations --empty dbtest
     python populate.py
 ## Set up secret settings
-Copy `johnslist/secret_settings.py.template` to `johnslist/secret_settings.py` and set the variables inside.
+In `johnslist/`, copy `secret_settings.py.template` to `secret_settings.py` and set the variables inside.
 ## Run the server
     python manage.py runserver
