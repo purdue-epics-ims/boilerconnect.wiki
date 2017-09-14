@@ -1,3 +1,5 @@
+This project is written using Python 2. Use the Python 2 versions of these commands, if applicable.
+
 ## Setting up venv
     sudo apt-get virtualenv
     virtualenv venv
