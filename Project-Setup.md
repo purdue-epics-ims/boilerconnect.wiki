@@ -11,10 +11,10 @@ This project is written using Python 2. Use the Python 2 versions of these comma
     python populate.py
 if above command fails with the following message
 
-    django.core.management.base.CommandError: App 'dbtest' does not have migrations.
+    django.core.management.base.CommandError: App 'main' does not have migrations.
 then run
 
-    python manage.py makemigrations --empty dbtest
+    python manage.py makemigrations --empty main
     python populate.py
 ## Set up secret settings
 In `johnslist/`, copy `secret_settings.py.template` to `secret_settings.py` and set the variables inside.
